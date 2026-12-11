@@ -259,7 +259,7 @@
       "teamSize": "1 Player (Solo)",
       "eligibleDevices": "Mobile Smartphones Only (Android / iOS)",
       "status": "registration_open",
-      "published": false,
+      "published": true,
       "featured": false,
       "schedule": {
         "date": "",
