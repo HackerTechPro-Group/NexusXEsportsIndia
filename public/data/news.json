@@ -1,5 +1,18 @@
 {
   "schemaVersion": 2,
   "lastUpdated": "2026-12-11",
-  "entries": []
+  "entries": [
+    {
+      "id": "news-001",
+      "title": "NEXUSX SOLO CHAMPIONSHIP – REGISTRATION OPEN",
+      "description": "🏆 NEXUSX SOLO CHAMPIONSHIP – REGISTRATION OPEN!\n\n100 PLAYERS. ONE BATTLE. THREE WINNERS.\n\nNexusX Esports India presents a FREE BGMI Solo TPP Championship on Erangel.\n\nTOURNAMENT DETAILS\n\nGame: BGMI\nMode: Solo TPP\nMap: Erangel\nTotal Slots: 100 Players\nEntry Fee: 100% FREE\nMatch Date: To Be Announced\nMatch Time: To Be Announced (IST)\n\nPRIZE POOL – ₹100\n\n🥇 1st Place: ₹50\n🥈 2nd Place: ₹30\n🥉 3rd Place: ₹20\n\nREGISTRATION & VERIFICATION\n\nSubmit your registration with correct BGMI details and all required screenshots. Your details will be verified by the NexusX Esports India team. A confirmation email will be sent after successful verification.\n\nJOIN OUR WHATSAPP COMMUNITY\n\nhttps://chat.whatsapp.com/Bb5wB0uhUjL7M1Zvcze0bT\n\nNEXUSX ESPORTS INDIA\nSolo Skill. Ultimate Victory.\n\nIndependent community tournament. Not officially affiliated with KRAFTON or BGMI.",
+      "publishedDate": "2026-12-11",
+      "banner": "./images/news-season.jpg",
+      "externalUrl": "",
+      "category": "Community",
+      "pinned": true,
+      "published": true,
+      "archived": false
+    }
+  ]
 }
