@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-11",
   "tournaments": [
     {
       "id": "NX-SOLO-002",
@@ -287,6 +287,73 @@
         "All four players must submit correct IGN and UID.",
         "All team members must be available at the confirmed match time.",
         "1. All participants must agree to follow the official tournament rules."
+      ]
+    },
+    {
+      "id": "NX-SOLO-005",
+      "slug": "nexusx-solo-championship",
+      "title": "NEXUSX SOLO CHAMPIONSHIP",
+      "game": "BGMI",
+      "format": "Solo",
+      "mode": "TPP",
+      "season": "NEXUSX SOLO CHAMPIONSHIP",
+      "matchFormat": "Classic Solo TPP",
+      "map": "Erangel",
+      "banner": "./images/solo-banner.jpg",
+      "thumbnail": "./images/solo-banner.jpg",
+      "description": "100 players. One battle. Three winners! Compete in a FREE BGMI Solo TPP match on Erangel. Registration details and screenshots will be verified before confirmation.",
+      "matchesCount": 1,
+      "teamSize": "1 Player (Solo)",
+      "eligibleDevices": "Mobile Smartphones Only (Android / iOS)",
+      "status": "registration_open",
+      "published": false,
+      "featured": false,
+      "schedule": {
+        "date": "",
+        "reportingTime": "TBA",
+        "startTime": "",
+        "timezone": "Asia/Kolkata"
+      },
+      "prizes": {
+        "entryFee": "Free Entry",
+        "totalPrizePool": "INR 100",
+        "first": "INR 50",
+        "second": "INR 30",
+        "third": "INR 20",
+        "other": ""
+      },
+      "registration": {
+        "status": "open",
+        "formUrl": "https://forms.gle/PcET8tofCcgpMtGy7",
+        "buttonText": "Register Now",
+        "closingMessage": "Registration is currently closed. Please follow NexusX Esports India for future tournament updates.",
+        "openingDate": "",
+        "closingDate": "",
+        "whatsappCommunityUrl": "",
+        "instructions": "Register through the official Google Form. Submit your correct BGMI IGN, UID, WhatsApp number and required screenshots. Your registration will be reviewed by the NexusX Esports India team. A confirmation email will be sent after successful verification. Match date, time, room ID and password instructions will be shared separately.",
+        "additionalInstructions": "Only Solo TPP players are eligible.  Play using your registered BGMI account.  Hacks, cheats and unauthorized tools are prohibited.  Follow the official tournament rulebook.  Wait for the organizer's match instructions and check-in announcement."
+      },
+      "rules": [
+        "1. Only registered and verified players are allowed to participate.",
+        "2. Tournament Mode: Solo TPP – Erangel.",
+        "3. Only the registered BGMI account can be used.",
+        "4. Hacks, cheats, scripts and unauthorized tools are strictly prohibited.",
+        "5. Teaming with other players is not allowed.",
+        "6. Emulators and unauthorized third-party applications are prohibited.",
+        "7. Players must follow the organizer's match instructions.",
+        "8. Any rule violation may result in disqualification.",
+        "9. Organizer's decision regarding disputes and rule enforcement will be final.",
+        "1. Players must follow the official tournament rulebook."
+      ],
+      "eligibility": [
+        "1. Open to BGMI players.",
+        "2. Solo participation only – 1 player per registration.",
+        "3. Mobile smartphones only (Android/iOS).",
+        "4. Valid BGMI IGN and Character ID (UID) are mandatory.",
+        "5. Valid WhatsApp number and email address are required.",
+        "6. All required social media screenshots must be submitted.",
+        "7. Registration is free of charge.",
+        "1. Only verified registrations are eligible for participation."
       ]
     }
   ]
