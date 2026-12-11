@@ -19,10 +19,10 @@
       "teamSize": "1 Player (Solo)",
       "eligibleDevices": "Mobile Smartphones Only (Android / iOS)",
       "status": "registration_open",
-      "published": true,
-      "featured": true,
+      "published": false,
+      "featured": false,
       "schedule": {
-        "date": "2026-12-01",
+        "date": "",
         "reportingTime": "",
         "startTime": "20:00",
         "timezone": "Asia/Kolkata"
